@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Local secrets — copy from config/settings.example.json
+config/settings.json
+
+# Generated render artifacts (huge, regeneratable).
+output/**/*
+!output/.gitkeep
+
+# Whisper model cache (downloaded on first run).
+.cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

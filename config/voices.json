@@ -1,0 +1,23 @@
+{
+  "_comment": "Voice configuration per language. The english voice (Adam) is a deep, cinematic documentary narrator. Hindi reuses the existing AmrutDeshmukh voice from the project root.",
+
+  "en": {
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "voice_name": "Adam",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity_boost": 0.85,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+
+  "hi": {
+    "voice_id": "LHJy3mhZWsvhUjy0zUM1",
+    "voice_name": "AmrutDeshmukh",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity_boost": 0.88,
+    "style": 0.4,
+    "use_speaker_boost": true
+  }
+}

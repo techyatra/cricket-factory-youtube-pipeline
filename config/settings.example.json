@@ -1,0 +1,34 @@
+{
+  "elevenlabs_api_key": "sk_your_elevenlabs_key_here",
+  "anthropic_api_key": "sk-ant-your_anthropic_key_here",
+
+  "output_dir": "output",
+
+  "video": {
+    "resolution_width": 1080,
+    "resolution_height": 1920,
+    "fps": 30,
+    "background_color": "#08090F"
+  },
+
+  "audio": {
+    "loudnorm_target_lufs": -14,
+    "music_db_under_voice": -22,
+    "voice_pad_seconds": 0.15
+  },
+
+  "subtitles": {
+    "font_en": "Haettenschweiler",
+    "font_en_fallback": "Bahnschrift",
+    "font_hi": "Nirmala UI",
+    "font_size": 64,
+    "margin_bottom_px": 380,
+    "outline_px": 5,
+    "primary_color": "#FFFFFF",
+    "highlight_color": "#F5C84B"
+  },
+
+  "whisper": {
+    "model": "base"
+  }
+}

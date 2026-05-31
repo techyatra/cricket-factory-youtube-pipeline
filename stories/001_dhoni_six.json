@@ -1,0 +1,139 @@
+{
+  "story_id": "001_dhoni_six",
+  "channel": "22 Yards Tales",
+
+  "title": {
+    "en": "The Six That Ended 28 Years",
+    "hi": "वो छक्का जिसने इंतज़ार खत्म किया"
+  },
+  "subtitle": {
+    "en": "2 April 2011  —  Wankhede, Mumbai",
+    "hi": "2 अप्रैल 2011  —  वानखेड़े, मुंबई"
+  },
+
+  "music_file": null,
+  "music_volume_db": -22,
+
+  "accent_color": "#F5C84B",
+  "secondary_color": "#1E5BD8",
+
+  "scenes": [
+    {
+      "id": 1,
+      "type": "title_card",
+      "duration": 4.5,
+      "data": {
+        "title_key": "title",
+        "subtitle_key": "subtitle"
+      },
+      "narration": {
+        "en": "April second, two thousand eleven. The night a billion people held their breath.",
+        "hi": "दो अप्रैल दो हज़ार ग्यारह। वो रात, जब पूरे देश की धड़कनें थम गई थीं।"
+      }
+    },
+
+    {
+      "id": 2,
+      "type": "stat_card",
+      "duration": 5.5,
+      "data": {
+        "label": { "en": "TARGET", "hi": "लक्ष्य" },
+        "value": "275",
+        "sublabel": { "en": "Sri Lanka set the chase", "hi": "श्रीलंका का स्कोर" }
+      },
+      "narration": {
+        "en": "India had not lifted the World Cup in twenty-eight long years. Sri Lanka had set a target of two hundred and seventy five.",
+        "hi": "अट्ठाईस साल का इंतज़ार। श्रीलंका ने रखा था दो सौ पचहत्तर का मुश्किल लक्ष्य।"
+      }
+    },
+
+    {
+      "id": 3,
+      "type": "stat_card",
+      "duration": 5.5,
+      "data": {
+        "label": { "en": "TO WIN", "hi": "जीत के लिए" },
+        "value": "4",
+        "sublabel": { "en": "off 10 balls — 49.2 overs", "hi": "10 गेंदों में — 49.2 ओवर" }
+      },
+      "narration": {
+        "en": "The chase had come down to this. Four runs to win. Just ten balls left. The pressure  —  unbearable.",
+        "hi": "मुकाबला आ पहुंचा था यहां। जीत के लिए चार रन। दस गेंदें बाकी। दबाव — असहनीय।"
+      }
+    },
+
+    {
+      "id": 4,
+      "type": "lower_third",
+      "duration": 5.5,
+      "data": {
+        "primary": "M.S. DHONI",
+        "secondary": { "en": "79* (72) — captain. promoted himself.", "hi": "79* (72) — कप्तान, खुद को प्रमोट किया।" }
+      },
+      "narration": {
+        "en": "And there at the crease stood the captain. M.S. Dhoni had promoted himself up the order. The man for the moment.",
+        "hi": "और क्रीज़ पर खड़े थे कप्तान। एमएस धोनी ने खुद को ऊपर प्रमोट किया था। बस इसी पल के लिए।"
+      }
+    },
+
+    {
+      "id": 5,
+      "type": "pitch_shot",
+      "duration": 7.0,
+      "data": {
+        "bowler_label": { "en": "Kulasekara", "hi": "कुलसेकरा" },
+        "shot_label": { "en": "LONG-ON", "hi": "लॉन्ग-ऑन" }
+      },
+      "narration": {
+        "en": "Nuwan Kulasekara steamed in. The ball was full. And Dhoni... un-leashed.",
+        "hi": "नुवान कुलसेकरा ने डाली गेंद। फुल लेंथ पर। और धोनी ने... हवा में उछाल दी।"
+      }
+    },
+
+    {
+      "id": 6,
+      "type": "stat_card",
+      "duration": 4.5,
+      "data": {
+        "label": { "en": "WORLD CUP", "hi": "विश्व कप" },
+        "value": "INDIA",
+        "sublabel": { "en": "Six. Over long-on. History.", "hi": "छक्का। लॉन्ग-ऑन के पार। इतिहास।" }
+      },
+      "narration": {
+        "en": "The ball sailed over long-on. World cup. India's.",
+        "hi": "गेंद लॉन्ग-ऑन के पार। वर्ल्ड कप। भारत का।"
+      }
+    },
+
+    {
+      "id": 7,
+      "type": "quote_card",
+      "duration": 5.5,
+      "data": {
+        "quote": {
+          "en": "Dhoni finishes off in style. A magnificent strike into the crowd!",
+          "hi": "Dhoni finishes off in style. एक शानदार छक्का!"
+        },
+        "attribution": "Ravi Shastri"
+      },
+      "narration": {
+        "en": "Ravi Shastri's call became legend. A moment frozen in cricketing time.",
+        "hi": "रवि शास्त्री की commentary एक legend बन गई। एक लम्हा, जो हमेशा के लिए अमर हो गया।"
+      }
+    },
+
+    {
+      "id": 8,
+      "type": "outro_card",
+      "duration": 4.5,
+      "data": {
+        "headline": { "en": "MORE LEGENDS  —  EVERY WEEK", "hi": "नई कहानियां  —  हर हफ्ते" },
+        "cta": { "en": "SUBSCRIBE", "hi": "SUBSCRIBE" }
+      },
+      "narration": {
+        "en": "More moments that defined cricket. A new story  —  every week. Subscribe.",
+        "hi": "क्रिकेट के और भी सुनहरे लम्हे। हर हफ्ते एक नई कहानी। Subscribe ज़रूर करें।"
+      }
+    }
+  ]
+}
